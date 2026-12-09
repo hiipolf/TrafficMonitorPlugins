@@ -1,0 +1,3 @@
+# The plugin reads snapshots only; the host never waits on a device
+
+TrafficMonitor calls the plugin's data-required hook on the UI thread roughly once a second, while Bluetooth and 2.4 GHz reads can take seconds and can fail outright. We therefore keep all device I/O on a background thread that produces timestamped **snapshots**, and the **plugin shell** only ever reads the latest one. The **presentation core** turns snapshots into **value texts** and the **tooltip**, so it can be tested without any hardware or host. The alternative — reading a device on demand when the host asks — would stall the host's UI thread on every unreachable Bluetooth device, which is a failure mode the host gives plugins no way to recover from.

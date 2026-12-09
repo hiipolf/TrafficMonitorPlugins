@@ -1,0 +1,3 @@
+# Slots are a fixed set of eight, bound by the user
+
+The host enumerates a plugin's items once, at load time, and the set never changes afterwards. We therefore expose exactly eight **slots** with fixed **slot ids** (`wdbm_slot_1` … `wdbm_slot_8`) and let the user decide which device each **slot binding** points at. The alternative — one item per discovered device — would freeze the host's layout at the moment of load, adding or removing taskbar entries whenever a device connects, and would give the user no say in which device belongs where. Decoupling slot ids from device names also means renaming a device never disturbs the host's records or the user's configuration.

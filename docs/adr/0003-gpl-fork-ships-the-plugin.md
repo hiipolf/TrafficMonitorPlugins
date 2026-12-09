@@ -1,0 +1,3 @@
+# The plugin ships from the GPL fork; the documentation repository stays MIT
+
+The upstream project is GPL-3.0-or-later, so its code can only live in a GPL-licensed repository. We therefore build and release the plugin from the user's own GPL-3.0 fork, and the MIT-licensed download-page repository receives only a description and a link — never upstream code. The alternative, vendoring the GPL sources into the documentation repository, would put GPL code under an MIT license and make the download page a licensing hazard. The plugin therefore keeps its own version of the build and release line rather than sharing the documentation repository's.
