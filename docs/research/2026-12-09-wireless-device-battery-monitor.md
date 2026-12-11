@@ -64,9 +64,7 @@
 
 ### 2.1 设备大类（DeviceKind 枚举）
 
-```cpp
-enum class DeviceKind { Other, Mouse, Headset, Keyboard, Gamepad, Phone, Microphone, Speaker };
-```
+设备种类由上游 `src/devices.h` 的 `DeviceKind` 枚举表示，取值覆盖 Other、Mouse、Headset、Keyboard、Gamepad、Phone、Microphone、Speaker；此处只记录取值，不复制上游代码。
 来源：https://github.com/krisgfx9/Wireless-Device-Battery-Monitor/blob/main/src/devices.h
 
 一个物理设备可有多块电池（左右耳塞、充电仓），见同文件的 `BatteryComponent` 结构。
