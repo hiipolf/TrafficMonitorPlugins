@@ -331,3 +331,18 @@ A plugin for [TrafficMonitor](https://github.com/zhongyang219/TrafficMonitor) th
 * 下载链接：https://github.com/bestK/TMFetchPlugin/releases/latest
 * 相关链接：[[分享\] TMFetchPlugin 通用 HTTP/JSON 数据抓取插件 · Issue #2318 · zhongyang219/TrafficMonitor](https://github.com/zhongyang219/TrafficMonitor/issues/2318)
 
+### WDBattery 无线设备电量插件
+
+用于显示周围蓝牙 / 2.4GHz 设备（耳机、鼠标、键盘、手柄等）电量的 TrafficMonitor 插件。
+
+* 作者：[hiipolf](https://github.com/hiipolf)
+
+* 主页：[hiipolf/TrafficMonitor-WDBattery-Monitor-Plugin](https://github.com/hiipolf/TrafficMonitor-WDBattery-Monitor-Plugin)
+
+* 版本：V1.0.0
+
+* 下载链接：[Releases · hiipolf/TrafficMonitor-WDBattery-Monitor-Plugin](https://github.com/hiipolf/TrafficMonitor-WDBattery-Monitor-Plugin/releases/tag/wdbm-v1.0.0)
+
+> 本插件与上游的托盘程序 [BatteryHub](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) 是两个相互独立的产品：插件只读取设备的电量，不向任何地方发送数据；BatteryHub 是独立的托盘应用。二者共用同一套设备读取层，因此插件以 GPL-3.0 授权发布。
+
+
