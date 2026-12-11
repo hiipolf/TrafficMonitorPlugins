@@ -319,3 +319,18 @@ A generic HTTP / JSON fetcher plugin for [TrafficMonitor](https://github.com/zho
 * Download url: https://github.com/bestK/TMFetchPlugin/releases/latest
 * Related url: [[分享\] TMFetchPlugin 通用 HTTP/JSON 数据抓取插件 · Issue #2318 · zhongyang219/TrafficMonitor](https://github.com/zhongyang219/TrafficMonitor/issues/2318)
 
+### WDBattery Wireless Device Battery Plugin
+
+A TrafficMonitor plugin that shows the battery level of the nearby Bluetooth / 2.4 GHz devices (earbuds, mice, keyboards, gamepads, etc.).
+
+* Author: [hiipolf](https://github.com/hiipolf)
+
+* Homepage: [hiipolf/TrafficMonitor-WDBattery-Monitor-Plugin](https://github.com/hiipolf/TrafficMonitor-WDBattery-Monitor-Plugin)
+
+* Version: V1.0.0
+
+* Download url: [Releases · hiipolf/TrafficMonitor-WDBattery-Monitor-Plugin](https://github.com/hiipolf/TrafficMonitor-WDBattery-Monitor-Plugin/releases/tag/wdbm-v1.0.0)
+
+> This plugin and the upstream tray application [BatteryHub](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) are two separate products: the plugin only reads the battery level of the devices and sends nothing anywhere; BatteryHub is a standalone tray application. Both share the same device-reading layer, so the plugin is released under GPL-3.0.
+
+
